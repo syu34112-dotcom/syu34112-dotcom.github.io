@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuhan Zhang</title>
+<meta name="claude:search" content="Personal academic homepage of Yuhan Zhang, a chip architecture researcher. A plain white page in the classic style of a GitHub Pages researcher site: portrait and short bio at the top, then ruled sections with bulleted lists for research areas, publications, open source and experience.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light}
+body{margin:0;background:#fff;color:#000;font:17px/1.45 "Times New Roman",Times,"Songti SC",SimSun,serif}
+main{max-width:660px;margin:0 auto;padding:40px 20px 48px}
+header{display:flex;gap:44px;align-items:center;margin-bottom:30px}
+header img{flex:none;width:150px;height:200px;object-fit:cover}
+header p{margin:0 0 14px}
+header p:last-child{margin:0}
+h1{font-size:22px;line-height:1.2;margin:0 0 4px}
+h2{font-size:24px;line-height:1.2;margin:20px 0 14px}
+hr{border:0;border-top:1px solid #999;margin:22px 0}
+ul{margin:0;padding-left:34px}
+li{margin:0 0 8px}
+a{color:#0000c8}a:visited{color:#551a8b}
+a:focus-visible{outline:2px solid #0000c8;outline-offset:2px}
+@media(max-width:520px){header{flex-direction:column;align-items:flex-start;gap:20px}ul{padding-left:22px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="photo.jpg" alt="Portrait of Yuhan Zhang" width="150" height="200">
+  <div>
+    <h1>Yuhan Zhang</h1>
+    <p>Researcher, University of Bologna<br>
+    <a id="mail"><i>syu34112 [at] gmail.com</i></a><br>
+    <a href="https://scholar.google.com/citations?user=Da6ueqYJKHgC&amp;hl=en">Google Scholar</a>, <a href="https://github.com/syu34112-dotcom">GitHub</a></p>
+    <p>I design SoCs and accelerators for efficient AI. I work at the <a href="https://pulp-platform.org">PULP Platform</a> and the Department of Electrical, Electronic, and Information Engineering (DEI) in Bologna, Italy.</p>
+  </div>
+</header>
+
+<hr>
+<h2>Research Areas</h2>
+<ul>
+  <li>Energy-efficient processors for frontier model inference (LLM, VLM)</li>
+  <li>Low-precision arithmetic</li>
+  <li>Mesh-based many-core architectures and their software</li>
+  <li>AI-assisted chip design</li>
+</ul>
+
+<hr>
+<h2>Selected Publications</h2>
+<ul>
+  <li>(IEEE Micro, 2026) <b>Yuhan Zhang</b>, Xirong Bao, Yi Wei, Jinbo Wang. "LPE: An Energy-Efficient Processor for LLM Inference via Redundancy Elimination and Adaptive Tensor Optimization." (<a href="https://doi.org/10.1109/MM.2026.3743855">DOI</a>)</li>
+  <li>(DAC'26) <b>Yuhan Zhang</b>†, Zhou Wang†, Zhou Shu, Jiuren Zhou, Yanqing Xu, Xiaonan Tang, Shushan Qiao, Tianchun Ye, Yang Liu, Anil A. Bharath, Emm Mic Drakakis. "DSPE: An Energy-Efficient Edge Processor for DeepSeek Inference with MerkleTree-based Incremental Pruning, Multi-Stage Boothing Lookup and Dynamic Adaptive Posit Processing." (<a href="https://arxiv.org/abs/2605.08615">arxiv</a>, <a href="https://arxiv.org/pdf/2605.08615">PDF</a>, <a href="https://doi.org/10.1145/3770743.3805813">DOI</a>)</li>
+  <li>(Electronics, 2026) <b>Yuhan Zhang</b>, Jinbo Wang, Xirong Bao. "SaE-FPGA: A Secure and Efficient DNN Accelerator on FPGA with Integrated Hash-Bypass and BRAM-LUT Mixed-Precision Booth Multiply." (<a href="https://doi.org/10.3390/electronics15112255">DOI</a>)</li>
+  <li>(FPGA'25 poster) Wenheng Ma†, Xinhao Yang†, Shulin Zeng, Tengxuan Liu, Libo Shen, Hongyi Wang, Shiyao Li, Jiewen Wang, <b>Yuhan Zhang</b>, et al. "FMC-LLM: Enabling FPGAs for Efficient Batched Decoding of 70B+ LLMs with a Memory-Centric Streaming Architecture." (<a href="https://doi.org/10.1145/3706628.3708863">DOI</a>)</li>
+</ul>
+<p>† Equal contribution.</p>
+
+<hr>
+<h2>Open Source</h2>
+<ul>
+  <li><a href="https://github.com/pulp-platform/magia-sdk">magia-sdk</a>: contributing to the software development kit for MAGIA, a mesh-based architecture from the PULP project.</li>
+</ul>
+
+<hr>
+<h2>Experience</h2>
+<ul>
+  <li>Researcher, DEI, University of Bologna, Italy. Current.</li>
+  <li>ASIC/FPGA Intern, Infinigence AI, Beijing, China. Aug. 2024 – Aug. 2025.<br>Worked on AI chip and FPGA systems for LLMs, including FMC-LLM (FPGA'25).</li>
+  <li>School of Computer Science and Engineering, Northeastern University, Shenyang, China.</li>
+</ul>
+
+<hr>
+Last update: Dec., 2026.
+</main>
+<script>
+// Builds the mail link in the browser, so the full address is not in the page source for spam bots.
+document.getElementById("mail").href = "mailto:" + ["syu34112", "gmail.com"].join("@");
+</script>
+</body>
+</html>
